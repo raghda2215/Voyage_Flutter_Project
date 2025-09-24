@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "324184584846",
+    "project_id": "voyage-6702e",
+    "storage_bucket": "voyage-6702e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:324184584846:android:770f683dd39626fca34fdf",
+        "android_client_info": {
+          "package_name": "com.example.voyage_test_"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOGsvrV-OtJaeP4Z5BIbHDewr6scOec0A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
